@@ -44,10 +44,12 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/188cba1a-fe54-4549-a6e5-3bb6b8d7b120)
 
 ## Output
+<img width="826" height="602" alt="Screenshot 2026-12-23 124107" src="https://github.com/user-attachments/assets/ef915b3d-210c-467a-8c2e-b5d2f3a451ce" />
+<img width="857" height="791" alt="Screenshot 2026-12-23 124127" src="https://github.com/user-attachments/assets/416844ee-71be-4931-af78-ea98147122d8" />
 
 
-### Name:
-### Register Number: 
+### Name:R.keerthika
+### Register Number:26011835 
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
